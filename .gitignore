@@ -4,5 +4,6 @@ dist/
 .env.local
 .env.development
 .env.production
+API_KEYS.md
 npm-debug.log
 .DS_Store
